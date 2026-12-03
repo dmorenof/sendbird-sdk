@@ -7,13 +7,16 @@ namespace SendbirdSDK\DTOs\MigrateMessages;
 final class OneOfFileMessageRequestThumbnailsInner extends \Dmorenof\SdkRuntime\OneOf
 {
     protected const array TYPES = ['string', \SendbirdSDK\DTOs\InnerVariant2DTO::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'string',
+            'json' => [
+                'string',
+            ],
         ],
         [
-            'kind' => 'object',
+            'json' => [
+                'object',
+            ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }
