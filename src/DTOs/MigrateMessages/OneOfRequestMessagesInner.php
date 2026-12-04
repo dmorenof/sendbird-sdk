@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\DTOs\MigrateMessages;
 
-final class OneOfRequestMessagesInner extends \Dmorenof\SdkRuntime\OneOf
+final class OneOfRequestMessagesInner extends \SDKGenerator\Runtime\OneOf
 {
     protected const array TYPES = [\SendbirdSDK\DTOs\MigrateMessages\TextMessage\Request::class, \SendbirdSDK\DTOs\MigrateMessages\FileMessage\Request::class, \SendbirdSDK\DTOs\MigrateMessages\AdminMessage\Request::class];
     protected const array SELECTOR = [

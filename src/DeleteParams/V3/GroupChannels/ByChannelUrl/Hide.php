@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\DeleteParams\V3\GroupChannels\ByChannelUrl;
 
-final class Hide extends \Dmorenof\SdkRuntime\DTO
+final class Hide extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'user_id',

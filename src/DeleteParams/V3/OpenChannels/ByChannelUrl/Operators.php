@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\DeleteParams\V3\OpenChannels\ByChannelUrl;
 
-final class Operators extends \Dmorenof\SdkRuntime\DTO
+final class Operators extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'operator_ids',

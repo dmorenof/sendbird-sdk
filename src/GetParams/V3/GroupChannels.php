@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\GetParams\V3;
 
-final class GroupChannels extends \Dmorenof\SdkRuntime\DTO
+final class GroupChannels extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'apiToken',

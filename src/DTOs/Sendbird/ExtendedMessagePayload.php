@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\Sendbird;
 /**
  * Specifies the extended message payload which is used to send a message with a custom message type.
  */
-final class ExtendedMessagePayload extends \Dmorenof\SdkRuntime\DTO
+final class ExtendedMessagePayload extends \SDKGenerator\Runtime\DTO
 {
     /**
      * JSON format you want to embed in message, eq : {"title": "title", "image": "https://link.to/image.jpg"}

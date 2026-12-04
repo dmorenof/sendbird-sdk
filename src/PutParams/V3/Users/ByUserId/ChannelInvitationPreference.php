@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\PutParams\V3\Users\ByUserId;
 
-final class ChannelInvitationPreference extends \Dmorenof\SdkRuntime\DTO
+final class ChannelInvitationPreference extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

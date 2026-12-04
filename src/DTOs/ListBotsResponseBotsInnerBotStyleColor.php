@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs;
 /**
  * Example: {"accent_color":"accent_color","bot_message_color":"bot_message_color","theme":"theme"}
  */
-final class ListBotsResponseBotsInnerBotStyleColor extends \Dmorenof\SdkRuntime\DTO
+final class ListBotsResponseBotsInnerBotStyleColor extends \SDKGenerator\Runtime\DTO
 {
     public string $accent_color;
     public string $bot_message_color;

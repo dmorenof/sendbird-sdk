@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\GetParams\V3\Applications;
 
-final class Dau extends \Dmorenof\SdkRuntime\DTO
+final class Dau extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

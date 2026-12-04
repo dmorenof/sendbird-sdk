@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\PathParams\V3\Users\ByUserId\Block;
 
-final class ByTargetId extends \Dmorenof\SdkRuntime\DTO
+final class ByTargetId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'target_id',

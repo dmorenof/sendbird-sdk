@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\DTOs;
 
-final class ResetChatHistoryRequest extends \Dmorenof\SdkRuntime\DTO
+final class ResetChatHistoryRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'user_id',

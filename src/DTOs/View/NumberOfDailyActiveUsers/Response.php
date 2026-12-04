@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\View\NumberOfDailyActiveUsers;
 /**
  * Example: {"dau":0}
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public int $dau;
 

@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\Update;
 /**
  * updateBotByIdData
  */
-final class BotByIdData extends \Dmorenof\SdkRuntime\DTO
+final class BotByIdData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'bot_callback_url',

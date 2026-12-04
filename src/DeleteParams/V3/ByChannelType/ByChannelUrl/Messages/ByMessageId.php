@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\DeleteParams\V3\ByChannelType\ByChannelUrl\Messages;
 
-final class ByMessageId extends \Dmorenof\SdkRuntime\DTO
+final class ByMessageId extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

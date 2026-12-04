@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\Collections\ListBotsResponse;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\SendbirdSDK\DTOs\ListBotsResponseBotsInner> */
-final class BotsCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\SendbirdSDK\DTOs\ListBotsResponseBotsInner> */
+final class BotsCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \SendbirdSDK\DTOs\ListBotsResponseBotsInner::class;
 }

@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs;
 /**
  * Example: {"ts_message_offset":0}
  */
-final class ResetChatHistoryResponse extends \Dmorenof\SdkRuntime\DTO
+final class ResetChatHistoryResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The timestamp in Unix milliseconds indicating the point in time that determines when the user can view messages in a specific channel. Messages sent on or before this timestamp can't be viewed by the user.

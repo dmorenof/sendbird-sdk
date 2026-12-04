@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\DTOs;
 
-final class JoinChannelsRequest extends \Dmorenof\SdkRuntime\DTO
+final class JoinChannelsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'channel_urls',

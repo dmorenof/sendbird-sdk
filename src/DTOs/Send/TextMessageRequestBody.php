@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\DTOs\Send;
 
-final class TextMessageRequestBody extends \Dmorenof\SdkRuntime\DTO
+final class TextMessageRequestBody extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'message',
@@ -54,7 +54,7 @@ final class TextMessageRequestBody extends \Dmorenof\SdkRuntime\DTO
             'message_type' => is_string($value) ? $this->message_type = \SendbirdSDK\Enums\Send\TextMessageRequestBody\MessageTypeEnum::from($value) : parent::assignMember($name, $value),
             'poll_id' => is_int($value) ? $this->poll_id = $value : parent::assignMember($name, $value),
             'send_push' => is_bool($value) ? $this->send_push = $value : parent::assignMember($name, $value),
-            'sorted_metaarray' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->sorted_metaarray = new \SendbirdSDK\Collections\Send\ABotMessage\Request\SortedMetaarrayCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\SortedMetaarrayInner::class)) : parent::assignMember($name, $value),
+            'sorted_metaarray' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->sorted_metaarray = new \SendbirdSDK\Collections\Send\ABotMessage\Request\SortedMetaarrayCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\SortedMetaarrayInner::class)) : parent::assignMember($name, $value),
             'sound' => is_string($value) ? $this->sound = $value : parent::assignMember($name, $value),
             'volume' => is_float($value) ? $this->volume = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs;
 /**
  * Example: {"tokens":["tokens","tokens"],"type":"type","user":{"metadata":"{}","require_auth_for_profile_image":true,"is_active":true,"role":"","user_id":"user_id","profile_url":"profile_url","nickname":"nickname","is_blocked_by_me":true},"token":["token","token"]}
  */
-final class ListRegistrationOrDeviceTokensResponse extends \Dmorenof\SdkRuntime\DTO
+final class ListRegistrationOrDeviceTokensResponse extends \SDKGenerator\Runtime\DTO
 {
     public \SendbirdSDK\Collections\StringCollection $token;
     public \SendbirdSDK\Collections\StringCollection $tokens;

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\PathParams\V3\GroupChannels\ByChannelUrl\Members;
 
-final class ByUserId extends \Dmorenof\SdkRuntime\DTO
+final class ByUserId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'channel_url',

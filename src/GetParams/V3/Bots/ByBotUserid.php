@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\GetParams\V3\Bots;
 
-final class ByBotUserid extends \Dmorenof\SdkRuntime\DTO
+final class ByBotUserid extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

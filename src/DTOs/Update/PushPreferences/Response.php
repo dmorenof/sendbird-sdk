@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\Update\PushPreferences;
 /**
  * Example: {"timezone":"timezone","push_blocked_bot_ids":["push_blocked_bot_ids","push_blocked_bot_ids"],"do_not_disturb":true,"enable_push_for_replies":true,"start_min":2,"snooze_end_ts":1,"dnd_schedules":[{"time_windows":[{"end_min":2,"start_hour":7,"end_hour":3,"start_min":9},{"end_min":2,"start_hour":7,"end_hour":3,"start_min":9}],"day_of_week":"monday"},{"time_windows":[{"end_min":2,"start_hour":7,"end_hour":3,"start_min":9},{"end_min":2,"start_hour":7,"end_hour":3,"start_min":9}],"day_of_week":"monday"}],"snooze_enabled":true,"end_min":6,"push_sound":"push_sound","start_hour":5,"snooze_start_ts":5,"push_trigger_option":null,"end_hour":0,"block_push_from_bots":true}
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public bool $block_push_from_bots;
     public \SendbirdSDK\Collections\Update\PushPreferences\Response\DndSchedulesCollection $dnd_schedules;
@@ -35,7 +35,7 @@ final class Response extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'block_push_from_bots' => is_bool($value) ? $this->block_push_from_bots = $value : parent::assignMember($name, $value),
-            'dnd_schedules' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->dnd_schedules = new \SendbirdSDK\Collections\Update\PushPreferences\Response\DndSchedulesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \SendbirdSDK\DTOs\Update\PushPreferencesRequestDndSchedulesInner::class)) : parent::assignMember($name, $value),
+            'dnd_schedules' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->dnd_schedules = new \SendbirdSDK\Collections\Update\PushPreferences\Response\DndSchedulesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Update\PushPreferencesRequestDndSchedulesInner::class)) : parent::assignMember($name, $value),
             'do_not_disturb' => is_bool($value) ? $this->do_not_disturb = $value : parent::assignMember($name, $value),
             'enable_push_for_replies' => is_bool($value) ? $this->enable_push_for_replies = $value : parent::assignMember($name, $value),
             'end_hour' => is_int($value) ? $this->end_hour = $value : parent::assignMember($name, $value),

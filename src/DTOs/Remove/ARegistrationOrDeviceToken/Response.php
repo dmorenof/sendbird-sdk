@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\Remove\ARegistrationOrDeviceToken;
 /**
  * Example: {"user":{"metadata":"{}","require_auth_for_profile_image":true,"is_active":true,"role":"","user_id":"user_id","profile_url":"profile_url","nickname":"nickname","is_blocked_by_me":true},"token":"token"}
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public string $token;
     public \SendbirdSDK\DTOs\Sendbird\BasicUserInfo $user;

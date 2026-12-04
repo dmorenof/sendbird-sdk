@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\ScheduleAnAnnouncement;
 /**
  * Example: {"cover_url":"cover_url","data":"data","custom_type":"custom_type","name":"name","distinct":true}
  */
-final class RequestCreateChannelOptions extends \Dmorenof\SdkRuntime\DTO
+final class RequestCreateChannelOptions extends \SDKGenerator\Runtime\DTO
 {
     public string $cover_url;
     public string $custom_type;

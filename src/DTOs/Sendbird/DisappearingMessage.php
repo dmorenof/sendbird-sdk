@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\Sendbird;
 /**
  * Example: {"is_triggered_by_message_read":true,"message_survival_seconds":6}
  */
-final class DisappearingMessage extends \Dmorenof\SdkRuntime\DTO
+final class DisappearingMessage extends \SDKGenerator\Runtime\DTO
 {
     public bool $is_triggered_by_message_read;
     public int $message_survival_seconds;

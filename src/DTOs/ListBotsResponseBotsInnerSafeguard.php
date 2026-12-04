@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs;
 /**
  * Example: {"pii_masking":true,"banned_phrases":["",""],"message":"message","enabled":true}
  */
-final class ListBotsResponseBotsInnerSafeguard extends \Dmorenof\SdkRuntime\DTO
+final class ListBotsResponseBotsInnerSafeguard extends \SDKGenerator\Runtime\DTO
 {
     /**
      * @var list<mixed>

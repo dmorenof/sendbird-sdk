@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\MigrateMessages;
 /**
  * Example: {"rewind_read_ts":true,"messages":[null,null],"update_read_ts":true}
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     public \SendbirdSDK\Collections\MigrateMessages\Request\MessagesCollection $messages;
     public bool $rewind_read_ts;

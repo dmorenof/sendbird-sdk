@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\DTOs;
 
-final class ChooseAPushNotificationContentTemplateRequest extends \Dmorenof\SdkRuntime\DTO
+final class ChooseAPushNotificationContentTemplateRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

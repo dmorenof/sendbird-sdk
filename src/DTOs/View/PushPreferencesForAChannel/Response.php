@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\View\PushPreferencesForAChannel;
 /**
  * Example: {"enable":true,"push_sound":"push_sound","push_trigger_option":null}
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public bool $enable;
     public string $push_sound;

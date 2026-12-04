@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs;
 /**
  * Example: {"data":{"suggested_replies":["suggested_replies","suggested_replies"]},"message":"message"}
  */
-final class ListBotsResponseBotsInnerFirstMessagesInner extends \Dmorenof\SdkRuntime\DTO
+final class ListBotsResponseBotsInnerFirstMessagesInner extends \SDKGenerator\Runtime\DTO
 {
     public \SendbirdSDK\DTOs\ListBotsResponseBotsInnerFirstMessagesInnerData $data;
     public string $message;

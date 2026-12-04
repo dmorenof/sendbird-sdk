@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\DTOs\ScheduleAnAnnouncement;
 
-final class RequestMessage extends \Dmorenof\SdkRuntime\DTO
+final class RequestMessage extends \SDKGenerator\Runtime\DTO
 {
     public string $content;
     public string $custom_type;

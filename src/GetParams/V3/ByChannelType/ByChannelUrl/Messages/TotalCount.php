@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\GetParams\V3\ByChannelType\ByChannelUrl\Messages;
 
-final class TotalCount extends \Dmorenof\SdkRuntime\DTO
+final class TotalCount extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

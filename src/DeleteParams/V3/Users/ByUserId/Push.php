@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\DeleteParams\V3\Users\ByUserId;
 
-final class Push extends \Dmorenof\SdkRuntime\DTO
+final class Push extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

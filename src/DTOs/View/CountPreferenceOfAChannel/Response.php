@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\View\CountPreferenceOfAChannel;
 /**
  * Example: {"count_preference":"false"}
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public \SendbirdSDK\Enums\View\CountPreferenceOfAChannel\Response\CountPreferenceEnum $count_preference;
 

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\PathParams\V3\Users\ByUserId\Push\ByTokenType;
 
-final class ByToken extends \Dmorenof\SdkRuntime\DTO
+final class ByToken extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'token',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\DTOs\Get;
 
-final class AGroupChannelResponseAllOf extends \Dmorenof\SdkRuntime\DTO
+final class AGroupChannelResponseAllOf extends \SDKGenerator\Runtime\DTO
 {
     public \SendbirdSDK\DTOs\Sendbird\GroupChannelDetailChannel $channel;
 

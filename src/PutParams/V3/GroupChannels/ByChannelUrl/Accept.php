@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\PutParams\V3\GroupChannels\ByChannelUrl;
 
-final class Accept extends \Dmorenof\SdkRuntime\DTO
+final class Accept extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

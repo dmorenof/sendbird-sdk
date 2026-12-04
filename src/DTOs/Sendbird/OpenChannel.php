@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\Sendbird;
 /**
  * Example: {"cover_url":"cover_url","metadata":"{}","data":"data","custom_type":"custom_type","is_ephemeral":true,"created_at":0,"is_dynamic_partitioned":true,"channel_url":"channel_url","freeze":true,"participant_count":1,"operators":[{"metadata":"{}","require_auth_for_profile_image":true,"is_active":true,"role":"","user_id":"user_id","profile_url":"profile_url","nickname":"nickname","is_blocked_by_me":true},{"metadata":"{}","require_auth_for_profile_image":true,"is_active":true,"role":"","user_id":"user_id","profile_url":"profile_url","nickname":"nickname","is_blocked_by_me":true}],"max_length_message":6,"name":"name"}
  */
-final class OpenChannel extends \Dmorenof\SdkRuntime\DTO
+final class OpenChannel extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'channel_url',
@@ -43,7 +43,7 @@ final class OpenChannel extends \Dmorenof\SdkRuntime\DTO
             'is_ephemeral' => is_bool($value) ? $this->is_ephemeral = $value : parent::assignMember($name, $value),
             'max_length_message' => is_int($value) ? $this->max_length_message = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'operators' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->operators = new \SendbirdSDK\Collections\Sendbird\Message\Response\MentionedUsersCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\BasicUserInfo::class)) : parent::assignMember($name, $value),
+            'operators' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->operators = new \SendbirdSDK\Collections\Sendbird\Message\Response\MentionedUsersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\BasicUserInfo::class)) : parent::assignMember($name, $value),
             'participant_count' => is_int($value) ? $this->participant_count = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

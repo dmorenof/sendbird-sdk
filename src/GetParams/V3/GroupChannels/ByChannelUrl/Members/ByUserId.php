@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\GetParams\V3\GroupChannels\ByChannelUrl\Members;
 
-final class ByUserId extends \Dmorenof\SdkRuntime\DTO
+final class ByUserId extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

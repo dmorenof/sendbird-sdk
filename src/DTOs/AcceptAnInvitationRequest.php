@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\DTOs;
 
-final class AcceptAnInvitationRequest extends \Dmorenof\SdkRuntime\DTO
+final class AcceptAnInvitationRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'user_id',

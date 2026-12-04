@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\DTOs\Get\AGroupChannel;
 
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'channel_url',
@@ -108,7 +108,7 @@ final class Response extends \Dmorenof\SdkRuntime\DTO
             'max_length_message' => is_int($value) ? $this->max_length_message = $value : parent::assignMember($name, $value),
             'member_count' => is_int($value) ? $this->member_count = $value : parent::assignMember($name, $value),
             'member_state' => is_string($value) ? $this->member_state = \SendbirdSDK\Enums\Get\AGroupChannel\Response\MemberStateEnum::from($value) : parent::assignMember($name, $value),
-            'members' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->members = new \SendbirdSDK\Collections\Sendbird\GroupChannel\MembersCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\Member::class)) : parent::assignMember($name, $value),
+            'members' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->members = new \SendbirdSDK\Collections\Sendbird\GroupChannel\MembersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\Member::class)) : parent::assignMember($name, $value),
             'message_survival_seconds' => is_int($value) ? $this->message_survival_seconds = $value : parent::assignMember($name, $value),
             'my_role' => is_string($value) ? $this->my_role = \SendbirdSDK\Enums\Get\AGroupChannel\Response\MyRoleEnum::from($value) : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),

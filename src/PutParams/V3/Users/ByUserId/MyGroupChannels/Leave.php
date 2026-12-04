@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\PutParams\V3\Users\ByUserId\MyGroupChannels;
 
-final class Leave extends \Dmorenof\SdkRuntime\DTO
+final class Leave extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

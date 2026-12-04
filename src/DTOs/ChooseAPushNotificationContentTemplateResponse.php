@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs;
 /**
  * Example: {"name":"name"}
  */
-final class ChooseAPushNotificationContentTemplateResponse extends \Dmorenof\SdkRuntime\DTO
+final class ChooseAPushNotificationContentTemplateResponse extends \SDKGenerator\Runtime\DTO
 {
     public string $name;
 

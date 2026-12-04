@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs;
 /**
  * Example: {"is_member":true,"state":"invited"}
  */
-final class CheckIfMemberResponse extends \Dmorenof\SdkRuntime\DTO
+final class CheckIfMemberResponse extends \SDKGenerator\Runtime\DTO
 {
     public bool $is_member;
     public \SendbirdSDK\Enums\CheckIfMemberResponse\StateEnum $state;

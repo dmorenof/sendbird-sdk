@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\PathParams\V3\Bots\ByBotUserid\Channels;
 
-final class ByChannelUrl extends \Dmorenof\SdkRuntime\DTO
+final class ByChannelUrl extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'bot_userid',

@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\Create\AChannelMetadata;
 /**
  * Example: {"metadata":"{}","include_ts":0}
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Format: int64

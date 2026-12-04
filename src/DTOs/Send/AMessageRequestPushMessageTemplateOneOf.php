@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\DTOs\Send;
 
-final class AMessageRequestPushMessageTemplateOneOf extends \Dmorenof\SdkRuntime\DTO
+final class AMessageRequestPushMessageTemplateOneOf extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Specifies the body of the custom push notification template. You can customize the body using the variables sender_name and message, which can be later replaced with corresponding real values when the template is sent out as a notification request to FCM, HMS, or APNs.

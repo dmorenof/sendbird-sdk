@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\DTOs;
 
-final class RegisterOperatorsToAGroupChannelRequest extends \Dmorenof\SdkRuntime\DTO
+final class RegisterOperatorsToAGroupChannelRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'operator_ids',

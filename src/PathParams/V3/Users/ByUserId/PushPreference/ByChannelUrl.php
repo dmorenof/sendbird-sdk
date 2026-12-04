@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\PathParams\V3\Users\ByUserId\PushPreference;
 
-final class ByChannelUrl extends \Dmorenof\SdkRuntime\DTO
+final class ByChannelUrl extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'channel_url',

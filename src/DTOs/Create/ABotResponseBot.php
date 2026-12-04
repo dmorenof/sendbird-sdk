@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\Create;
 /**
  * Example: {"feedback":true,"bot_profile_url":"bot_profile_url","bot_userid":"bot_userid","bot_metadata":"{}","bot_type":"bot_type","bot_nickname":"bot_nickname","bot_token":"bot_token","bot_require_auth_for_profile_image":true,"ai_agent_type":"ai_agent_type"}
  */
-final class ABotResponseBot extends \Dmorenof\SdkRuntime\DTO
+final class ABotResponseBot extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'bot_userid',
