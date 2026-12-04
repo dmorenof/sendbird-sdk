@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\View\BotById;
 /**
  * Example: {"show_member":true,"enable_mark_as_read":true,"is_privacy_mode":true,"bot_callback_url":"bot_callback_url","bot":{"bot_profile_url":"bot_profile_url","bot_userid":"bot_userid","bot_metadata":"{}","bot_type":"bot_type","bot_token":"bot_token","bot_nickname":"bot_nickname"},"channel_invitation_preference":0}
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public \SendbirdSDK\DTOs\View\BotByIdResponseBot $bot;
     public string $bot_callback_url;

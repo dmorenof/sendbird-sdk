@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\Sendbird;
 /**
  * Example: {"cover_url":"cover_url","data":"data","custom_type":"custom_type","max_length_message":6,"name":"name","created_at":0,"member_count":1,"channel_url":"channel_url"}
  */
-final class GroupChannelDetailChannel extends \Dmorenof\SdkRuntime\DTO
+final class GroupChannelDetailChannel extends \SDKGenerator\Runtime\DTO
 {
     public string $channel_url;
     public string $cover_url;

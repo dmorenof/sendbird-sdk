@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\DTOs\Create\UserToken;
 
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Format: int64

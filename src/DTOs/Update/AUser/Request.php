@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\DTOs\Update\AUser;
 
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     public ?\SendbirdSDK\Collections\StringCollection $discovery_keys;
     public bool $is_active;

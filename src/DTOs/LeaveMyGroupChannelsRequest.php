@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\DTOs;
 
-final class LeaveMyGroupChannelsRequest extends \Dmorenof\SdkRuntime\DTO
+final class LeaveMyGroupChannelsRequest extends \SDKGenerator\Runtime\DTO
 {
     public string $custom_type;
 

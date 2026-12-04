@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\PutParams\V3\OpenChannels\ByChannelUrl;
 
-final class Freeze extends \Dmorenof\SdkRuntime\DTO
+final class Freeze extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

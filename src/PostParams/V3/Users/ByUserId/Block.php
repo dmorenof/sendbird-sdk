@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\PostParams\V3\Users\ByUserId;
 
-final class Block extends \Dmorenof\SdkRuntime\DTO
+final class Block extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

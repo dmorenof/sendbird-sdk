@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\PathParams\V3\Users\ByUserId\Metadata;
 
-final class ByKey extends \Dmorenof\SdkRuntime\DTO
+final class ByKey extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'key',

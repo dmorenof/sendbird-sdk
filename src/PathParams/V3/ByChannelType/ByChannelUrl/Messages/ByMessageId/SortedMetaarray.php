@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId;
 
-final class SortedMetaarray extends \Dmorenof\SdkRuntime\DTO
+final class SortedMetaarray extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'channel_type',

@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\View;
 /**
  * Example: {"bot_profile_url":"bot_profile_url","bot_userid":"bot_userid","bot_metadata":"{}","bot_type":"bot_type","bot_token":"bot_token","bot_nickname":"bot_nickname"}
  */
-final class BotByIdResponseBot extends \Dmorenof\SdkRuntime\DTO
+final class BotByIdResponseBot extends \SDKGenerator\Runtime\DTO
 {
     public \SendbirdSDK\DTOs\View\BotByIdResponseBot\BotMetadataDTO $bot_metadata;
     public string $bot_nickname;

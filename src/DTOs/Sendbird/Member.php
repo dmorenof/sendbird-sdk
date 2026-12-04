@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\Sendbird;
 /**
  * Example: {"metadata":"{}","is_active":true,"is_blocking_me":true,"require_auth_for_profile_image":true,"role":"","profile_url":"profile_url","muted_end_at":2,"delivered_ts":9,"do_not_disturb":true,"is_muted":true,"read_ts":4,"is_blocked_by_me":true,"friend_name":"friend_name","friend_discovery_key":["friend_discovery_key","friend_discovery_key"],"muted_description":"muted_description","push_enabled":true,"user_id":"user_id","nickname":"nickname","is_online":true,"push_trigger_option":null,"state":"","last_seen_at":3}
  */
-final class Member extends \Dmorenof\SdkRuntime\DTO
+final class Member extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'user_id',

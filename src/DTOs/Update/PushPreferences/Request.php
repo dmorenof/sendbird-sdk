@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\DTOs\Update\PushPreferences;
 
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     public bool $block_push_from_bots;
     public \SendbirdSDK\Collections\Update\PushPreferences\Response\DndSchedulesCollection $dnd_schedules;
@@ -32,7 +32,7 @@ final class Request extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'block_push_from_bots' => is_bool($value) ? $this->block_push_from_bots = $value : parent::assignMember($name, $value),
-            'dnd_schedules' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->dnd_schedules = new \SendbirdSDK\Collections\Update\PushPreferences\Response\DndSchedulesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \SendbirdSDK\DTOs\Update\PushPreferencesRequestDndSchedulesInner::class)) : parent::assignMember($name, $value),
+            'dnd_schedules' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->dnd_schedules = new \SendbirdSDK\Collections\Update\PushPreferences\Response\DndSchedulesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Update\PushPreferencesRequestDndSchedulesInner::class)) : parent::assignMember($name, $value),
             'do_not_disturb' => is_bool($value) ? $this->do_not_disturb = $value : parent::assignMember($name, $value),
             'enable_push_for_replies' => is_bool($value) ? $this->enable_push_for_replies = $value : parent::assignMember($name, $value),
             'end_hour' => is_int($value) ? $this->end_hour = $value : parent::assignMember($name, $value),

@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs;
 /**
  * Example: {"suggested_replies":["suggested_replies","suggested_replies"]}
  */
-final class ListBotsResponseBotsInnerFirstMessagesInnerData extends \Dmorenof\SdkRuntime\DTO
+final class ListBotsResponseBotsInnerFirstMessagesInnerData extends \SDKGenerator\Runtime\DTO
 {
     public \SendbirdSDK\Collections\StringCollection $suggested_replies;
 

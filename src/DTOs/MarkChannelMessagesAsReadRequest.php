@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs;
 /**
  * Example: {"user_id":"user_id"}
  */
-final class MarkChannelMessagesAsReadRequest extends \Dmorenof\SdkRuntime\DTO
+final class MarkChannelMessagesAsReadRequest extends \SDKGenerator\Runtime\DTO
 {
     public string $user_id;
 

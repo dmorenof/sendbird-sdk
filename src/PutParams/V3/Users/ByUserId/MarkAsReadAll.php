@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\PutParams\V3\Users\ByUserId;
 
-final class MarkAsReadAll extends \Dmorenof\SdkRuntime\DTO
+final class MarkAsReadAll extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

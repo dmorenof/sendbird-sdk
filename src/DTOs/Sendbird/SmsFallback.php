@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\Sendbird;
 /**
  * Example: {"exclude_user_ids":["exclude_user_ids","exclude_user_ids"],"wait_seconds":1}
  */
-final class SmsFallback extends \Dmorenof\SdkRuntime\DTO
+final class SmsFallback extends \SDKGenerator\Runtime\DTO
 {
     public \SendbirdSDK\Collections\StringCollection $exclude_user_ids;
     public int $wait_seconds;

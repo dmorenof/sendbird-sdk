@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\ScheduleAnAnnouncement;
 /**
  * Example: {"message_retention_hour":1,"data":"data","custom_type":"custom_type","user_id":"user_id","type":"type","content":"content"}
  */
-final class ResponseMessage extends \Dmorenof\SdkRuntime\DTO
+final class ResponseMessage extends \SDKGenerator\Runtime\DTO
 {
     public string $content;
     public string $custom_type;

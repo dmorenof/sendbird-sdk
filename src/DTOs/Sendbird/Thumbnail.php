@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\Sendbird;
 /**
  * Example: {"real_width":1,"width":1,"plain_url":"plain_url","real_height":1,"url":"url","height":7}
  */
-final class Thumbnail extends \Dmorenof\SdkRuntime\DTO
+final class Thumbnail extends \SDKGenerator\Runtime\DTO
 {
     public int $height;
     public string $plain_url;

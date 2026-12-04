@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\Sendbird;
 /**
  * Example: {"value":["value","value"],"key":"key"}
  */
-final class SortedMetaarrayInner extends \Dmorenof\SdkRuntime\DTO
+final class SortedMetaarrayInner extends \SDKGenerator\Runtime\DTO
 {
     public string $key;
     public \SendbirdSDK\Collections\StringCollection $value;

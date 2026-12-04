@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\Sendbird;
 /**
  * Example: {"updated_at":2,"user_ids":["user_ids","user_ids"],"key":"key"}
  */
-final class Reaction extends \Dmorenof\SdkRuntime\DTO
+final class Reaction extends \SDKGenerator\Runtime\DTO
 {
     public string $key;
     /**

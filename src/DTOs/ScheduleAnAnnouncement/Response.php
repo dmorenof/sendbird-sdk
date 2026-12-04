@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\ScheduleAnAnnouncement;
 /**
  * Example: {"create_channel_options":{"cover_url":"cover_url","data":"data","custom_type":"custom_type","name":"name","distinct":true},"end_at":6,"enable_push":true,"mark_as_read":true,"target_at":"target_at","unique_id":"unique_id","target_user_count":2,"announcement_group":"announcement_group","sent_channel_count":7,"sent_user_count":9,"scheduled_at":2,"open_count":5,"message":{"message_retention_hour":1,"data":"data","custom_type":"custom_type","user_id":"user_id","type":"type","content":"content"},"priority":"priority","target_channel_count":3,"target_channel_type":"target_channel_type","completed_at":0,"cease_at":"cease_at","resume_at":"resume_at","send_to_frozen_channels":true,"target_custom_type":"target_custom_type","create_channel":true,"open_rate":5.637376656633329,"status":"status"}
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public string $announcement_group;
     public string $cease_at;

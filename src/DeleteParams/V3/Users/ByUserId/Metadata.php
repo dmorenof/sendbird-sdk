@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\DeleteParams\V3\Users\ByUserId;
 
-final class Metadata extends \Dmorenof\SdkRuntime\DTO
+final class Metadata extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

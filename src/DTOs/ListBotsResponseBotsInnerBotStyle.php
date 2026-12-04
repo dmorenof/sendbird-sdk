@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs;
 /**
  * Example: {"color":{"accent_color":"accent_color","bot_message_color":"bot_message_color","theme":"theme"},"toggle_button_type":"toggle_button_type","toggle_button_url":"toggle_button_url","auto_open":true}
  */
-final class ListBotsResponseBotsInnerBotStyle extends \Dmorenof\SdkRuntime\DTO
+final class ListBotsResponseBotsInnerBotStyle extends \SDKGenerator\Runtime\DTO
 {
     public bool $auto_open;
     public \SendbirdSDK\DTOs\ListBotsResponseBotsInnerBotStyleColor $color;

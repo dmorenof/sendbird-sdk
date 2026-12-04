@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\GetParams\V3\Users\ByUserId;
 
-final class UnreadChannelCount extends \Dmorenof\SdkRuntime\DTO
+final class UnreadChannelCount extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

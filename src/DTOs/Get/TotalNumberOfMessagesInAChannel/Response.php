@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\Get\TotalNumberOfMessagesInAChannel;
 /**
  * Example: {"total":0}
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public int $total;
 

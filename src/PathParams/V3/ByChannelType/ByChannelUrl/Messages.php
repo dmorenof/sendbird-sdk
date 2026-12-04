@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl;
 
-final class Messages extends \Dmorenof\SdkRuntime\DTO
+final class Messages extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'channel_type',

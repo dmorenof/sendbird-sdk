@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\Update;
 /**
  * Example: {"end_min":2,"start_hour":7,"end_hour":3,"start_min":9}
  */
-final class PushPreferencesRequestDndSchedulesInnerTimeWindowsInner extends \Dmorenof\SdkRuntime\DTO
+final class PushPreferencesRequestDndSchedulesInnerTimeWindowsInner extends \SDKGenerator\Runtime\DTO
 {
     public int $end_hour;
     public int $end_min;

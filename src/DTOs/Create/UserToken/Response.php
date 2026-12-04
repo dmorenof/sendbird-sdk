@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\Create\UserToken;
 /**
  * Example: {"expires_at":0,"token":"token"}
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Format: int64

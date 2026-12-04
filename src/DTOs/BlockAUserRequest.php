@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\DTOs;
 
-final class BlockAUserRequest extends \Dmorenof\SdkRuntime\DTO
+final class BlockAUserRequest extends \SDKGenerator\Runtime\DTO
 {
     public string $target_id;
     /**

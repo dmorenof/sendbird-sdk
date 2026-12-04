@@ -7,7 +7,7 @@ namespace SendbirdSDK\DTOs\Sendbird;
 /**
  * Example: {"update_last_message":true,"update_mention_count":true,"send_push_notification":"send_push_notification","update_unread_count":true}
  */
-final class MessageResponseMessageEvents extends \Dmorenof\SdkRuntime\DTO
+final class MessageResponseMessageEvents extends \SDKGenerator\Runtime\DTO
 {
     public string $send_push_notification;
     public bool $update_last_message;

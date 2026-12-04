@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\PutParams\V3\ByChannelType\ByChannelUrl;
 
-final class Metadata extends \Dmorenof\SdkRuntime\DTO
+final class Metadata extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],
